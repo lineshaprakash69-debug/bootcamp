@@ -1,0 +1,40 @@
+
+<html>
+  <head>
+    <title>hello world</title>
+    <link rel="stylesheet" href="styles.css"/>
+  <body>
+    <div id="container">
+      <div id="profilepic">
+
+      </div>
+      </div>
+      <head>
+        <style>
+          #container{
+            height:100px;
+            width:100px;
+            border:100px;
+            background colour:(red)
+
+          }
+      #profilepic{
+        height:10px;
+        width:auto;
+        border;10px
+        margin-left:10px
+        margin-right:10px
+      }
+      #profiledetails{
+        height:50px;
+        width:50px;
+        
+        
+      }
+        </style>
+  </head>
+  
+  
+ 
+  
+  </html>
